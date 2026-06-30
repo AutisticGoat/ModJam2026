@@ -1,0 +1,18 @@
+<players root="gfx/characters/players/" 
+	portraitroot="gfx/ui/boss/" 
+	nameimageroot="gfx/ui/boss/" 
+	bigportraitroot="gfx/ui/stage/"> 
+	<player 
+		name="ModJamChar" 
+		skin="player_omori.png" 
+		hp="6"
+		skinColor="0" 
+		nameimage="playername_omori.png" 
+		portrait="playerportrait_omori.png" 
+		bigportrait="playerportrait_omori.png" 
+		costumeSuffix="Omori"
+		birthright="Feel more" 
+		pocketActive="Emotion Chart"
+		modcostume="1"
+	/> 
+</players>

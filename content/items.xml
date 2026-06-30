@@ -1,0 +1,165 @@
+<!-- Max current ID = 4 (change this when adding a new item) -->
+
+
+<items gfxroot="gfx/items/" version="1">
+	<passive
+		id="1" 
+		name="Shiny Knife" 
+		description="You can see your reflection in the blade" 
+		gfx="ShinyKnife.png"
+		quality="4"
+		tags="offensive summonable"
+	/>
+	<active
+		id="2" 
+		name="Emotion Chart" 
+		description="A guide about emotions" 
+		gfx="emotion_chart.png"
+		quality="2" 
+		chargetype="timed"
+		maxcharges="270"
+		tags="offensive"
+	/>
+	<active
+		id="3" 
+		name="Calm Down" 
+		description="Take a deep breath" 
+		gfx="calmdown.png"
+		quality="0" 
+		chargetype="timed"
+		maxcharges="180"
+		hidden="true"
+	/>
+	<active
+		id="4" 
+		name="Overcome" 
+		description="Gather all your courage" 
+		gfx="overcome.png"
+		quality="0" 
+		chargetype="timed"
+		maxcharges="120"
+		hidden="true"
+	/>
+	<passive
+		id="5" 
+		name="Mr Plantegg" 
+		description="Makes a weird noise when you punch it" 
+		gfx="MrEggPlant.png"
+		quality="3"
+		tags="offensive summonable"
+	/>
+	<passive
+		id="6" 
+		name="Nail Bat" 
+		description="More dangerous than a Steak Knife" 
+		gfx="NailBat.png"
+		quality="3"
+		tags="offensive summonable"
+	/>
+	<passive
+		id="7" 
+		name="Violin Bow" 
+		description="A rhythm of three" 
+		gfx="NailBat.png"
+		quality="3"
+		tags="offensive summonable"
+	/>
+	<active
+		id="8"
+		name="Sparkler"
+		gfx="sparkler.png"
+		description="Little fires"
+		tags="offensive summonable"
+		maxcharges="1"
+	/>
+	<active
+		id="9"
+		name="Poetry book"
+		gfx="poetrybook.png"
+		description="Sad words strung together"
+		tags="offensive summonable"
+		maxcharges="1"
+	/>
+	<active
+		id="10"
+		name="Present"
+		gfx="present.png"
+		description="It's not what you wanted..."
+		tags="offensive summonable"
+		maxcharges="1"
+	/>
+	<active
+		id="11"
+		name="Air horn"
+		gfx="airhorn.png"
+		description="Who would invent this!?"
+		tags="offensive summonable"
+		maxcharges="1"
+	/>
+	<active
+		id="12"
+		name="Confetti"
+		description="Small squares of colorful paper"
+		gfx="raincloud.png"
+		tags="offensive summonable"
+		maxcharges="1"
+	/>
+	<active
+		id="13"
+		name="Rain cloud"
+		gfx="raincloud.png"
+		description="Angsty water droplets"
+		tags="offensive summonable"
+		maxcharges="1"
+	/>
+	<active
+		id="14"
+		name="Self-Help guide"
+		description="A book all about battles"
+		tags="offensive summonable"
+		gfx="selfhelpguide.png"
+		maxcharges="1"
+	/>
+	<active
+		id="15"
+		name="Rubber Ball"
+		description="Playground-tested, child-approved"
+		tags="offensive summonable"
+		gfx="selfhelpguide.png"
+		maxcharges="1"
+	/>
+
+
+	<null
+		id="1" 
+		name="Omori" 
+		persistent="true"
+		damagemult="1.1"
+		speed="0.1"
+	/>
+	<null
+		id="2" 
+		name="Sunny" 
+		persistent="true"
+	/>
+	<null
+		id="3" 
+		name="Aubrey_DW" 
+		persistent="true"
+		damagemult="1.3"
+		tearsmult="0.75"
+	/>
+	<null
+		id="4" 
+		name="Aubrey_RW" 
+		persistent="true"
+		damagemult="1.5"
+		range="100"
+	/>
+
+	<null
+		id="11" 
+		name="Emotion" 
+		persistent="true"
+	/>
+</items>
