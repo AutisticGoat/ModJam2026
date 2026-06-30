@@ -1,23 +1,26 @@
-local mod = ModJam2026 
+local mod = TheArchaeologist
 local enums = mod.Enums
 local players = enums.PlayerType
 local modules = mod.Modules
 local Player = modules.PLAYER
 local Helpers = modules.HELPERS
+local MaskMod = modules.MASKS
+local Masks = enums.Mask
 
-local Masks = {
-    ["Mask1"] = "Mask2",
-    ["Mask2"] = "Mask3",
-    ["Mask3"] = "Mask4",
-    ["Mask4"] = "Mask1",
+--- Hace muchos años las 4 naciones vivían en armonía xdXDDD
+local MaskCycle = {
+    [Masks.NONE] = Masks.CHAAC,
+    [Masks.CHAAC] = Masks.PACHAMAMA,
+    [Masks.PACHAMAMA] = Masks.ITOM_ACHAI,
+    [Masks.ITOM_ACHAI] = Masks.KON,
+    [Masks.KON] = Masks.NONE,
 }
 
 ---@param player EntityPlayer
 mod:AddCallback(ModCallbacks.MC_POST_PLAYER_INIT, function(_, player)
     if not Player.IsModJamChar(player) then return end
 
-    local Data = Helpers.GetPersistentEntityData(player)
-    Data.Mask = "Mask1"
+    MaskMod.SetMask(player, Masks.NONE)
 end)
 
 ---@param player EntityPlayer
@@ -27,7 +30,7 @@ mod:AddCallback(ModCallbacks.MC_POST_PLAYER_UPDATE, function(_, player)
 
     local Data = Helpers.GetPersistentEntityData(player)
 
-    Data.Mask = Masks[Data.Mask]
+    MaskMod.SetMask(player, MaskCycle[MaskMod.GetMask(player)])
 end)
 
 HudHelper.RegisterHUDElement({
@@ -43,6 +46,6 @@ HudHelper.RegisterHUDElement({
 		local playerpos = Isaac.WorldToScreen(player.Position)
         local data = Helpers.GetPersistentEntityData(player)
 
-        HudHelper.RenderFont(data.Mask, playerpos + Vector(-15, -50))
+        HudHelper.RenderFont(MaskMod.GetMask(player), playerpos + Vector(-15, -50))
 	end
 }, HudHelper.HUDType.EXTRA)

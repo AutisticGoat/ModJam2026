@@ -3,7 +3,7 @@
 	nameimageroot="gfx/ui/boss/" 
 	bigportraitroot="gfx/ui/stage/"> 
 	<player 
-		name="ModJamChar" 
+		name="The Archaeologist" 
 		skin="player_omori.png" 
 		hp="6"
 		skinColor="0" 

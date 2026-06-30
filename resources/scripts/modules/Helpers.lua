@@ -1,4 +1,4 @@
-local mod = ModJam2026
+local mod = TheArchaeologist
 local enums = mod.Enums
 local game = enums.Utils.GAME
 local Helpers = {}
@@ -129,7 +129,7 @@ end
 ---@param entity Entity
 ---@return table
 function Helpers.GetPersistentEntityData(entity)
-	local data, _ = EntitySaveStateManager.GetEntityData(ModJam2026, entity)
+	local data, _ = EntitySaveStateManager.GetEntityData(TheArchaeologist, entity)
 	return data
 end
 

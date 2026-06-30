@@ -1,4 +1,4 @@
-local mod = ModJam2026
+local mod = TheArchaeologist
 local enums = mod.Enums
 local players = enums.PlayerType
 local tables = enums.Tables
@@ -13,7 +13,7 @@ end
 --- @param tainted? boolean
 --- @return boolean
 function Player.IsModJamChar(player, tainted)
-    return player:GetPlayerType() == players.PLAYER_MODJAM_A
+    return player:GetPlayerType() == players.PLAYER_ARCHAEOLOGIST
 end
 
 ---@param player EntityPlayer

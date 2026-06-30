@@ -1,11 +1,20 @@
-local mod = ModJam2026
+local mod = TheArchaeologist
+-- local Mask = mod.Enums.Mask
 local Masks = {}
 
----@class Mask
----@field Name string
----@field Element string
----@field God string
----@field Religion string
+---@param player EntityPlayer
+function Masks.GetMask(player)
+    local perData = mod.Modules.HELPERS.GetPersistentEntityData(player)
 
+    return perData.Mask --[[@as Mask]]
+end
+
+---@param player EntityPlayer
+---@param mask Mask
+function Masks.SetMask(player, mask)
+    local perData = mod.Modules.HELPERS.GetPersistentEntityData(player)
+
+    perData.Mask = mask
+end
 
 return Masks

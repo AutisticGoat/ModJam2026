@@ -1,5 +1,5 @@
 ---@diagnostic disable: undefined-global
-local Mod = ModJam2026
+local Mod = TheArchaeologist
 local emptyShaderName = "HudHelperEmptyShader"
 
 local VERSION = 1.16 -- (v1.1.6) do not modify

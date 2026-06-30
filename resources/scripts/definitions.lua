@@ -1,8 +1,8 @@
 local game = Game()
 
-ModJam2026.Enums = {
+TheArchaeologist.Enums = {
     PlayerType = {
-        PLAYER_MODJAM_A = Isaac.GetPlayerTypeByName("ModJamChar")
+        PLAYER_ARCHAEOLOGIST = Isaac.GetPlayerTypeByName("The Archaeologist")
     },
     Utils = {
         GAME = game,
@@ -10,4 +10,12 @@ ModJam2026.Enums = {
         SFX = SFXManager(),
         ROOM = function () return game:GetRoom() end
     },
+    ---@enum Mask
+    Mask = {
+        NONE = "none",
+        ITOM_ACHAI = "Itom Achai",
+        CHAAC = "Chaac",
+        PACHAMAMA = "Pachamama",
+        KON = "Kon"
+    }
 }
